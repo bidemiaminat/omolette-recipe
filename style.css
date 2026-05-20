@@ -1,0 +1,156 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #f3e5d8;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  line-height: 1.6;
+}
+
+/* Wrapper */
+.wrapper {
+  max-width: 750px;
+  width: 100%;
+}
+
+/* Card */
+.card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Image */
+.hero-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 0;
+}
+
+/* Content */
+.content {
+  padding: 30px;
+}
+
+h1 {
+  font-size: 2rem; /* fluid typography */
+  margin-bottom: 15px;
+}
+
+.desc {
+  color: #555;
+  margin-bottom: 20px;
+  line-height: 1.8;
+}
+
+/* Prep box */
+.prep-box {
+  background: #fff5fa;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.prep-box h3 {
+  color: #7b284f;
+  margin-bottom: 10px;
+}
+
+.prep-box ul {
+  margin-left: 20px;
+}
+
+h2 {
+  margin: 20px 0 10px;
+  color: #7b284f;
+  font-size: 1.5rem;
+}
+
+ul, ol {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* Divider */
+hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 20px 0;
+}
+
+/* Table */
+.table-container {
+  overflow-x: auto; /* scrollable on small screens */
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 300px;
+}
+td {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+td:last-child {
+  text-align: right;
+  font-weight: bold;
+  color: #7b284f;
+}
+
+/* 📱 Mobile (up to 600px) */
+@media (max-width: 600px) {
+  body {
+    padding: 20px 10px;
+  }
+  .content {
+    padding: 20px;
+  }
+  h1 {
+    font-size: 1.5rem;
+  }
+  h2 {
+    font-size: 1.2rem;
+  }
+  .prep-box {
+    padding: 15px;
+  }
+}
+
+/* 📱 Tablet (601px–1024px) */
+@media (max-width: 1024px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+  h2 {
+    font-size: 1.4rem;
+  }
+  .content {
+    padding: 25px;
+  }
+}
+
+/* 💻 Large Desktop (1200px+) */
+@media (min-width: 1200px) {
+  .wrapper {
+    max-width: 1000px;
+  }
+  h1 {
+    font-size: 2.5rem;
+  }
+  h2 {
+    font-size: 1.8rem;
+  }
+}
